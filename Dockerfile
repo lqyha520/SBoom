@@ -34,7 +34,7 @@ RUN cd web && pnpm build \
  && cd ../admin && pnpm build
 
 # ─── 阶段二：Python 运行时 ───
-FROM python:3.12-slim-bookworm@sha256:392307d22300de8b5986851a12d9176dfc0fc073e65bf6523ebd7dcbeb23564e AS runtime
+FROM python:3.13-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3 AS runtime
 WORKDIR /app
 ENV PYTHONUNBUFFERED=1 \
     HOST=0.0.0.0 \
